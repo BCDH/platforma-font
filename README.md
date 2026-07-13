@@ -6,7 +6,7 @@ It was created in 2016 as an extension of Open Sans for dictionary text that mix
 
 In the meantime, Open Sans itself has expanded substantially, including the Cyrillic ranges that Platforma Sans originally supplemented and broader script coverage such as Hebrew; but Platforma Sans remains the Raskovnik release font because it has what the project needs, keeps the package focused, and has been tested against Raskovnik data, proofs, metrics, and combining-mark behavior.
 
-Current release: **Version 1.004**.
+Current release: **Version 1.005**.
 
 ## Files
 
@@ -43,6 +43,16 @@ Platforma Sans covers the core character repertoire needed by Raskovnik dictiona
 
 For the exact repertoire, consult the included PDF specimen for each style.
 
-## License
+## Copyright, Provenance, and License
 
-Platforma Sans is licensed under the [Apache License, Version 2.0](LICENSE).
+Platforma Sans is a modified version of
+[Open Sans 1.10](https://github.com/google/fonts/tree/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans), originally designed by Steve Matteson and distributed by Google Fonts under
+the Apache License, Version 2.0. The BCDH team began the Platforma-specific additions and modifications in 2016 for Raskovnik.
+
+The inherited Open Sans digitized data is copyright © 2010-2011 Google Corporation. The Platforma Sans additions and modifications are copyright © 2016-2026 [Belgrade Center for Digital Humanities](https://humanistika.org/).
+
+See [NOTICE](NOTICE) for the complete attribution statement.
+
+Platforma Sans 1.005 is licensed under the
+[Apache License, Version 2.0](LICENSE).
+[Current Open Sans releases](https://github.com/googlefonts/opensans) use the SIL Open Font License, but that later change does not replace the Apache 2.0 terms attached to Open Sans 1.10 and inherited by Platforma Sans.
