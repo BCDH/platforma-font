@@ -1,0 +1,18 @@
+# Changelog
+
+This file records documented public Platforma Sans releases beginning with
+version 1.006.
+
+## 1.006 — 2026-07-15
+
+- Added U+FE26 COMBINING CONJOINING MACRON for middle segments of extended
+  supralineation.
+- Added U+FE2E COMBINING CYRILLIC TITLO LEFT HALF and U+FE2F COMBINING
+  CYRILLIC TITLO RIGHT HALF, with mark attachment for two-letter and longer
+  Church Slavonic titlos.
+- Corrected dot-above and tilde stacking on precomposed Latin dot-above
+  letters, including decomposed `ė̃` and partially precomposed `ė̃` input.
+- Added U+A646 CYRILLIC CAPITAL LETTER IOTA and U+A647 CYRILLIC SMALL LETTER
+  IOTA, derived from the corresponding Platforma Sans Greek iota designs.
+- Added U+A652 CYRILLIC CAPITAL LETTER IOTIFIED YAT and U+A653 CYRILLIC SMALL
+  LETTER IOTIFIED YAT.
