@@ -3,6 +3,11 @@
 This file records documented public Platforma Sans releases beginning with
 version 1.006.
 
+## 1.007 — 2026-08-02
+
+- Preserved Platforma Sans's Serbian Cyrillic forms as the default designs.
+- Added Russian `locl` alternates for italic б, г, д, п, and т, and for upright/bold б; language-tagged Russian text now selects those alternates.
+
 ## 1.006 — 2026-07-15
 
 - Added U+FE26 COMBINING CONJOINING MACRON for middle segments of extended
