@@ -8,7 +8,7 @@ In the meantime, Open Sans itself has expanded substantially, including the Cyri
 
 As of version 1.006, Platforma Sans once again includes glyphs which are not covered by Open Sans. See [`CHANGELOG.md`](CHANGELOG.md).
 
-Current release: **Version 1.007**.
+Current release: **Version 1.008**.
 
 ## Files
 
@@ -42,6 +42,7 @@ Platforma Sans covers the core character repertoire needed by Raskovnik dictiona
 - Letterlike Symbols;
 - Number Forms;
 - selected Mathematical Operators;
+- selected Geometric Shapes used as Raskovnik section markers;
 - `U+25CC` Dotted Circle for inspecting and displaying combining marks.
 
 For the exact repertoire, consult the included PDF specimen for each style.
@@ -56,6 +57,6 @@ The inherited Open Sans digitized data is copyright © 2010-2011 Google Corporat
 
 See [NOTICE](NOTICE) for the complete attribution statement.
 
-Platforma Sans 1.007 is licensed under the
+Platforma Sans 1.008 is licensed under the
 [Apache License, Version 2.0](LICENSE).
 [Current Open Sans releases](https://github.com/googlefonts/opensans) use the SIL Open Font License, but that later change does not replace the Apache 2.0 terms attached to Open Sans 1.10 and inherited by Platforma Sans.

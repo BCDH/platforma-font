@@ -3,6 +3,10 @@
 This file records documented public Platforma Sans releases beginning with
 version 1.006.
 
+## 1.008 — 2026-08-11
+
+- Added U+271D LATIN CROSS, U+25C0 BLACK LEFT-POINTING TRIANGLE, U+25C6 BLACK DIAMOND, and U+25CF BLACK CIRCLE as custom Raskovnik section markers.
+
 ## 1.007 — 2026-08-02
 
 - Preserved Platforma Sans's Serbian Cyrillic forms as the default designs.
