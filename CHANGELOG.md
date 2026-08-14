@@ -3,6 +3,11 @@
 This file records documented public Platforma Sans releases beginning with
 version 1.006.
 
+## 1.009 — 2026-08-14
+
+- Added U+0328 COMBINING OGONEK with zero advance width, bottom-mark attachment, and stacking support.
+- Added U+01EA–U+01ED for O/o with ogonek and O/o with ogonek and macron, completing the twelve precomposed Latin ogonek letters.
+
 ## 1.008 — 2026-08-11
 
 - Added U+271D LATIN CROSS, U+25C0 BLACK LEFT-POINTING TRIANGLE, U+25C6 BLACK DIAMOND, and U+25CF BLACK CIRCLE as custom Raskovnik section markers.
