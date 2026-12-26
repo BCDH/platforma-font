@@ -3,6 +3,11 @@
 This file records documented public Platforma Sans releases beginning with
 version 1.006.
 
+## 1.010 — 2026-12-26
+
+- Added U+203F UNDERTIE and U+035C COMBINING DOUBLE BREVE BELOW in Regular, Bold and Italic. The undertie occupies a word space, and the double breve spans adjacent letters without adding space.
+- Added U+2E17 DOUBLE OBLIQUE HYPHEN (⸗) in Regular, Bold and Italic, with the same advance width as each style’s hyphen.
+
 ## 1.009 — 2026-08-14
 
 - Added U+0328 COMBINING OGONEK with zero advance width, bottom-mark attachment, and stacking support.

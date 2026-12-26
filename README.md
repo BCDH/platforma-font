@@ -8,7 +8,7 @@ In the meantime, Open Sans itself has expanded substantially, including the Cyri
 
 As of version 1.006, Platforma Sans once again includes glyphs which are not covered by Open Sans. See [`CHANGELOG.md`](CHANGELOG.md).
 
-Current release: **Version 1.009**.
+Current release: **Version 1.010**.
 
 ## Files
 
@@ -36,7 +36,7 @@ Platforma Sans covers the core character repertoire needed by Raskovnik dictiona
 - Cyrillic Supplement;
 - historical Cyrillic letters and signs;
 - Cyrillic Extended-A and selected Cyrillic Extended-B characters;
-- General Punctuation;
+- General Punctuation and Supplemental Punctuation;
 - Superscripts and Subscripts;
 - Currency Symbols;
 - Letterlike Symbols;
@@ -57,6 +57,6 @@ The inherited Open Sans digitized data is copyright © 2010-2011 Google Corporat
 
 See [NOTICE](NOTICE) for the complete attribution statement.
 
-Platforma Sans 1.009 is licensed under the
+Platforma Sans 1.010 is licensed under the
 [Apache License, Version 2.0](LICENSE).
 [Current Open Sans releases](https://github.com/googlefonts/opensans) use the SIL Open Font License, but that later change does not replace the Apache 2.0 terms attached to Open Sans 1.10 and inherited by Platforma Sans.
